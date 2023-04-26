@@ -4,7 +4,8 @@ The project should be able to function normally even when used in different coun
 <p align="center">
   <img src="https://user-images.githubusercontent.com/17756807/234505920-34b39cfa-7cc5-4d88-af57-112bb12230c1.png" />
 </p>
-## Elements that will be affected:
+
+## Elements that will be affected: ##
 Currency – computations, formats, conversions
 Language – spellings, terminologies, punctuations
 Date and Time – time zones 
