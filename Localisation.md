@@ -1,4 +1,4 @@
-SOFTWARE LOCALISATION
+# SOFTWARE LOCALISATION
 
 The project should be sensitive to people from different countries (user experience)
 The project should be able to function normally even when used in different countries (functionality)
