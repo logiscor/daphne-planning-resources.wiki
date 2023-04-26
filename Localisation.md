@@ -6,25 +6,25 @@ The project should be able to function normally even when used in different coun
 </p>
 
 ## Elements that will be affected: ##
-Currency – computations, formats, conversions
-Language – spellings, terminologies, punctuations
-Date and Time – time zones 
-Address – locations 
-Design – icons, colors, pop-ups
+* Currency – computations, formats, conversions
+* Language – spellings, terminologies, punctuations
+* Date and Time – time zones 
+* Address – locations 
+* Design – icons, colors, pop-ups
 
 ## Common solutions:
-Internationalization enables localization
-Build a library of internationalized objects
-UI
-Functionality
-Different characters support
-Right-to-left languages
-Currency, Language, Date and Time, and Address
-Use UTF-8 format
-Create a Do-Not-Translate list
-Use resource files
-XML, JSON, YAML, gettext
-Avoid hard-coded date, time, or currency formats
+* Internationalization enables localization
+* Build a library of internationalized objects
+* UI
+* Functionality
+* Different characters support
+* Right-to-left languages
+* Currency, Language, Date and Time, and Address
+* Use UTF-8 format
+* Create a Do-Not-Translate list
+* Use resource files
+* XML, JSON, YAML, gettext
+* Avoid hard-coded date, time, or currency formats
 
 
 How other companies do software localization:
