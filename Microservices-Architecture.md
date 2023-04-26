@@ -11,6 +11,11 @@ Microservices are small autonomous services that collaborate to form a broader a
 
 Each microservice should have a single, well‑defined responsibility, usually organized around business capabilities. Because microservices have a single responsibility, they ought to be relatively small, hence the name Microservices. We're trying to avoid creating gigantic services that have huge code bases and do everything, and this means that a microservice can be built and maintained by a small team of just a few developers, and in some ways this is one of the most compelling arguments for microservices, it gives us a way to scale our teams. And because microservices are autonomous, these teams are free to make progress and release new versions of their microservice without being held up by other teams.
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17756807/234500030-a50d8c50-f61d-4bdc-a101-6ee37f5ff521.png" />
+</p>
+
+
 ## API - The Central Component
 
 Each microservice exposes an API, it's quite often a HTTP API, but asynchronous communication with messaging is also commonly used. Anyone who wants to access the data owned by a microservice must do so via its API, which is essentially it's public interface. 
