@@ -12,7 +12,7 @@ The project should be able to function normally even when used in different coun
 * Address – locations 
 * Design – icons, colors, pop-ups
 
-## Common solutions:
+## Common tips and solutions:
 * Internationalization enables localization
 * Build a library of internationalized objects
 * UI
@@ -27,13 +27,13 @@ The project should be able to function normally even when used in different coun
 * Avoid hard-coded date, time, or currency formats
 
 
-How other companies do software localization:
-Localization teams
-Collaboration between developers and translators
-Extraction of internationalized objects
-Translation management systems
-Workspace
-Localization status
-Preview of translations
-Visual check
-Code repositories 
+## How other companies do software localization:
+* Localization teams
+* Collaboration between developers and translators
+* Extraction of internationalized objects
+* Translation management systems
+* Workspace
+* Localization status
+* Preview of translations
+* Visual check
+* Code repositories 
